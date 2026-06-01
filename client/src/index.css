@@ -1,0 +1,12 @@
+.btn-nalco {
+    background-color: #992211;
+    border-color: #992211;
+    color: #fff;
+}
+
+.btn-nalco:hover,
+.btn-nalco:focus {
+    background-color: #7a1b0d;
+    border-color: #7a1b0d;
+    color: #fff;
+}
