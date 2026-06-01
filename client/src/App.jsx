@@ -4,7 +4,6 @@ import Landing from './pages/Landing';
 import Login from './pages/Login';
 import Register from './pages/Register';
 import AdminDashboard from './pages/AdminDashboard';
-import AdminHistory from './pages/AdminHistory';
 import EmployeeDashboard from './pages/EmployeeDashboard';
 import Issues from './pages/Issues';
 import PendingProjects from './pages/PendingProjects';
@@ -24,11 +23,7 @@ const App = () => {
           <AdminDashboard />
         </ProtectedRoute>
       } />
-      <Route path='/admin-history' element={
-        <ProtectedRoute allowedRoles={['admin', 'manager']}>
-          <AdminHistory />
-        </ProtectedRoute>
-      } />
+    
       <Route path='/employee-dashboard' element={
         <ProtectedRoute allowedRoles={['employee']}>
           <EmployeeDashboard />
