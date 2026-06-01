@@ -3,7 +3,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import axios from 'axios';
 import Navbar from '../components/Navbar';
 
-const API = 'http://localhost:8000';
+const API = 'https://project-management-final-backend.onrender.com';
 
 const getPriorityBadge = (priority) => {
     switch ((priority || '').toLowerCase()) {

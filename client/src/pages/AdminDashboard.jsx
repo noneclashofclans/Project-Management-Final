@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import Navbar from '../components/Navbar';
 import axios from 'axios';
 
-const API = 'http://localhost:8000';
+const API = 'https://project-management-final-backend.onrender.com';
 
 const getRoleFromToken = () => {
     try {

@@ -2,7 +2,7 @@ import React, { useEffect, useState, useCallback } from 'react';
 import axios from 'axios';
 import Navbar from '../components/Navbar';
 
-const API = 'http://localhost:8000';
+const API = 'https://project-management-final-backend.onrender.com';
 
 const isCompleted = (status) => (status || '').toLowerCase() === 'completed';
 

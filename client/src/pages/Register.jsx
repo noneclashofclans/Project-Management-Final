@@ -33,7 +33,7 @@ const Register = () => {
     };
 
     try{
-      const response = await axios.post('http://localhost:8000/auth/register', payload);
+      const response = await axios.post('https://project-management-final-backend.onrender.com/auth/register', payload);
       
       setStatus({ type: 'success', text: 'Account created successfully! Redirecting to login...' });
 

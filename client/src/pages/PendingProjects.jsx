@@ -15,7 +15,7 @@ const PendingProjects = () => {
             try {
                 const token = localStorage.getItem('token');
 
-                const response = await axios.get('http://localhost:8000/projects/', {
+                const response = await axios.get('https://project-management-final-backend.onrender.com/projects/', {
                     headers: {
                         'Authorization': `Bearer ${token}`
                     }
